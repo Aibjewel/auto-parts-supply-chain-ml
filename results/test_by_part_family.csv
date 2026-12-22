@@ -1,0 +1,7 @@
+part_family,lines,late_lines,reviewed,late_found,late_rate,recall_at_quota
+Wiring harness,1087,450,286,227,0.413983,0.504444
+Brake assembly,771,253,146,114,0.328145,0.450593
+Fastener,1307,449,240,183,0.343535,0.407572
+Molded trim,921,326,174,130,0.353963,0.398773
+Seal,1041,387,193,151,0.371758,0.390181
+Sensor,779,286,123,103,0.367137,0.360140

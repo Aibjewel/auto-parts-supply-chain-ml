@@ -1,0 +1,11 @@
+split,method,selected,lines,late_lines,late_rate,average_precision,roc_auc,reviewed,late_found,precision_at_quota,recall_at_quota
+validation,Logistic regression,True,5033,1368,0.271806,0.645643,0.825056,991,644,0.649849,0.470760
+validation,Random forest,False,5033,1368,0.271806,0.577666,0.786881,991,594,0.599395,0.434211
+validation,Constant score,False,5033,1368,0.271806,0.271806,0.500000,991,284,0.286579,0.207602
+validation,Planner rule,False,5033,1368,0.271806,0.466007,0.730425,991,504,0.508577,0.368421
+validation,Logistic regression (no supplier ID),False,5033,1368,0.271806,0.589114,0.794723,991,597,0.602422,0.436404
+test,Logistic regression,True,5906,2151,0.364206,0.742731,0.830769,1162,908,0.781411,0.422129
+test,Random forest,False,5906,2151,0.364206,0.684418,0.790740,1162,858,0.738382,0.398884
+test,Constant score,False,5906,2151,0.364206,0.364206,0.500000,1162,408,0.351119,0.189679
+test,Planner rule,False,5906,2151,0.364206,0.593227,0.742890,1162,766,0.659208,0.356113
+test,Logistic regression (no supplier ID),False,5906,2151,0.364206,0.706985,0.810765,1162,873,0.751291,0.405858
